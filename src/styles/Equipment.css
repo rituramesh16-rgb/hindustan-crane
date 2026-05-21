@@ -1,0 +1,85 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap');
+
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:'Outfit', sans-serif;
+}
+
+.equipment-page{
+  width:100%;
+  min-height:100vh;
+  background:#f5f7fb;
+  padding-top:130px;
+}
+
+.equipment-container{
+  width:100%;
+  padding:40px 8%;
+}
+
+.equipment-container h1{
+  font-size:52px;
+  color:#06132d;
+  margin-bottom:15px;
+}
+
+.equipment-container p{
+  font-size:18px;
+  color:#475569;
+  margin-bottom:40px;
+}
+
+.table-wrapper{
+  width:100%;
+  overflow-x:auto;
+  background:white;
+  border-radius:18px;
+  box-shadow:0 10px 30px rgba(0,0,0,0.08);
+}
+
+table{
+  width:100%;
+  border-collapse:collapse;
+}
+
+thead{
+  background:#03102a;
+}
+
+thead th{
+  color:white;
+  padding:20px;
+  font-size:16px;
+  text-align:left;
+}
+
+tbody td{
+  padding:18px 20px;
+  border-bottom:1px solid #e2e8f0;
+  color:#334155;
+  font-size:15px;
+}
+
+tbody tr:hover{
+  background:#f8fafc;
+}
+
+@media(max-width:768px){
+
+  .equipment-container h1{
+    font-size:38px;
+  }
+
+  .equipment-container p{
+    font-size:16px;
+  }
+
+  thead th,
+  tbody td{
+    padding:14px;
+    font-size:14px;
+  }
+
+}

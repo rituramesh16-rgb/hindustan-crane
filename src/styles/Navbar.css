@@ -1,0 +1,114 @@
+/* NAVBAR */
+
+.navbar{
+  position:fixed;
+  top:0;
+  left:0;
+  width:100%;
+  padding:20px 8%;
+  background:#0f172a;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  z-index:1000;
+  box-shadow:0 4px 12px rgba(0,0,0,0.2);
+}
+
+/* LOGO */
+
+.logo a{
+  color:#facc15;
+  text-decoration:none;
+  font-size:30px;
+  font-weight:700;
+  letter-spacing:1px;
+}
+
+/* NAV LINKS */
+
+.nav-links{
+  display:flex;
+  align-items:center;
+  gap:35px;
+  list-style:none;
+}
+
+.nav-links a{
+  color:white;
+  text-decoration:none;
+  font-size:17px;
+  font-weight:500;
+  transition:0.3s;
+  position:relative;
+}
+
+/* HOVER EFFECT */
+
+.nav-links a:hover{
+  color:#facc15;
+}
+
+/* ACTIVE LINK */
+
+.nav-links .active{
+  color:#facc15;
+}
+
+.nav-links .active::after{
+  content:"";
+  position:absolute;
+  left:0;
+  bottom:-6px;
+  width:100%;
+  height:2px;
+  background:#facc15;
+}
+
+/* BUTTON */
+
+.nav-btn{
+  background:#facc15;
+  color:#111827;
+  text-decoration:none;
+  padding:12px 26px;
+  border-radius:6px;
+  font-weight:700;
+  transition:0.3s;
+}
+
+.nav-btn:hover{
+  background:#eab308;
+}
+
+/* RESPONSIVE */
+
+@media(max-width:992px){
+
+  .navbar{
+    padding:18px 6%;
+  }
+
+  .nav-links{
+    gap:20px;
+  }
+
+  .logo a{
+    font-size:24px;
+  }
+
+}
+
+@media(max-width:768px){
+
+  .navbar{
+    flex-direction:column;
+    gap:20px;
+  }
+
+  .nav-links{
+    flex-wrap:wrap;
+    justify-content:center;
+    gap:15px;
+  }
+
+}
